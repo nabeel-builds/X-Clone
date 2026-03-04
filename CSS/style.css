@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@media screen and (max-width:765px) {
+    #Third{
+        display: none;
+    }
+}
